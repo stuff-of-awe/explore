@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
-gem "faraday", "2.15.1"
+gem "faraday", "2.16.0"
 gem "faraday-retry", "2.4.0"
 gem "github-pages", "~> 233", group: :jekyll_plugins
 gem "json", "3.2.0"
